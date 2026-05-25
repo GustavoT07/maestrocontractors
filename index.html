@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page | Your Company</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">
+  <img src="img/ChatGPT Image May 25, 2026, 05_12_59 PM.png" alt="Maestro Contractors">
+</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#contact" class="btn btn-primary">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Trusted local experts</span>
+          <h1>Build, improve, and transform your space with confidence.</h1>
+          <p>
+            We help homeowners and businesses complete reliable, high-quality projects with clear communication, professional service, and attention to detail from start to finish.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">Request a Free Estimate</a>
+            <a href="#services" class="btn btn-secondary">View Services</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+            <div class="auto-slider">
+              <img src="img/20220714_083852.jpg" alt="Project 1">
+              <img src="img/20220714_084058.jpg" alt="Project 2">
+              <img src="img/20220714_090924.jpg" alt="Project 3">
+              <img src="img/20250507_183823.jpg" alt="Project 4">
+              <img src="img/20250723_004138.jpg" alt="Project 5">
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Services designed around your needs</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="icon">01</div>
+            <h3>Home Remodeling</h3>
+            <p>Kitchen, bathroom, flooring, interior upgrades, and full renovation projects.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">02</div>
+            <h3>Repairs & Improvements</h3>
+            <p>Professional repair work, maintenance, and upgrades to keep your property in great shape.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="icon">03</div>
+            <h3>Project Estimates</h3>
+            <p>Clear estimates and guidance before starting your project, with honest recommendations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div class="about-box">
+          <div class="image-placeholder">
+            <img src="img/tatyocampo-engineer-8958207.jpg">
+          </div>
+        </div>
+
+        <div>
+          <h2>Why customers choose us</h2>
+          <p>
+            We focus on making the process simple, transparent, and professional. From the first conversation to the final result, our goal is to deliver work you can trust.
+          </p>
+          
+
+          <div class="stats">
+            <div class="stat">
+              <strong>22+</strong>
+              <span>Years Experience</span>
+            </div>
+            <div class="stat">
+              <strong>250+</strong>
+              <span>Projects Completed</span>
+            </div>
+            <div class="stat">
+              <strong>5★</strong>
+              <span>Customer Service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2>Ready to start your next project?</h2>
+        <p>Tell us what you need and we’ll contact you to discuss the next steps.</p>
+        <a href="#contact" class="btn btn-secondary">Contact Us Today</a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h3>Contact information</h3>
+          <p><strong>Phone:</strong> (239) 529-0161</p>
+          <p><strong>Email:</strong> info@maestrocontractors.net</p>
+          <p><strong>Service Area:</strong> Florida, USA</p>
+          <p><strong>Hours:</strong> Monday - Friday, 9:00 AM - 5:00 PM</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3>Request an estimate</h3>
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(000) 000-0000">
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select an option</option>
+              <option value="remodeling">Home Remodeling</option>
+              <option value="repairs">Repairs & Improvements</option>
+              <option value="estimate">Project Estimate</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Project Details</label>
+            <textarea id="message" name="message" placeholder="Tell us about your project"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Request</button>
+          <p class="form-message" id="formMessage">Thank you! Your request has been received.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Your Company. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    const contactForm = document.getElementById('contactForm');
+    const formMessage = document.getElementById('formMessage');
+    const year = document.getElementById('year');
+
+    year.textContent = new Date().getFullYear();
+
+    menuBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      menuBtn.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuBtn.textContent = '☰';
+      });
+    });
+
+    contactForm.addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      const formData = new FormData(contactForm);
+      const data = Object.fromEntries(formData.entries());
+
+      console.log('Form submitted:', data);
+
+      formMessage.style.display = 'block';
+      contactForm.reset();
+    });
+    
+  </script>
+</body>
+</html>
